@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday, Zoha 🎂</title>
+<meta name="claude:search" content="An animated birthday e-card for Zoha, whose birthday is on 4 January. Tap the envelope to open it, read heartfelt wishes, light and blow out the candles on a cake, and watch confetti. Looks like a dreamy rose-gold and plum greeting card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,500&family=Nunito:wght@400;600&display=swap">
+<style>
+:root{--bg1:#2b1238;--bg2:#12071c;--rose:#f4b6c8;--gold:#f2cf86;--cream:#fff4ea;--ink:#4a1d3d;--muted:#d9bfd6;
+--script:"Great Vibes","Snell Roundhand",cursive;--serif:"Playfair Display",Georgia,serif;--ui:Nunito,system-ui,sans-serif;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg1:#2b1238;--bg2:#12071c}}
+:root[data-theme="dark"]{--bg1:#2b1238}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{box-sizing:border-box}
+body{margin:0;min-height:100%;background:radial-gradient(120% 90% at 50% 20%,var(--bg1),var(--bg2));color:var(--cream);font:400 16px/1.5 var(--ui);overflow-x:hidden}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+.stars i{position:fixed;width:3px;height:3px;border-radius:50%;background:var(--gold);opacity:.6;animation:tw 3s infinite}
+@keyframes tw{50%{opacity:.1;transform:scale(.5)}}
+main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 16px 40px;position:relative;z-index:2}
+section{display:none;width:100%;max-width:460px;text-align:center;animation:in .8s ease both}
+section.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+h1,h2{font-family:var(--script);font-weight:400;margin:0;color:var(--gold)}
+.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:12px;color:var(--muted)}
+button{font:inherit;cursor:pointer;border:0}
+.btn{margin-top:22px;padding:13px 28px;border-radius:99px;background:linear-gradient(#f8dca0,#e3b25f);color:#3a1a2c;font:600 16px var(--ui);box-shadow:0 8px 26px rgba(0,0,0,.4);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(242,207,134,.4);box-shadow:none}
+/* envelope */
+.env{position:relative;width:min(320px,86vw);height:210px;margin:34px auto 10px;cursor:pointer;animation:float 3.5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.env .back,.env .front{position:absolute;inset:0;border-radius:10px}
+.env .back{background:#c97b98}
+.env .front{background:linear-gradient(135deg,#e9a4bb,#d98aa8);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);}
+.env .flap{position:absolute;left:0;right:0;top:0;height:60%;background:#f0b4c8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;border-radius:10px 10px 0 0}
+.env .seal{position:absolute;left:50%;top:48%;width:46px;height:46px;margin:-23px;border-radius:50%;background:radial-gradient(#ff7a96,#b3223f);z-index:4;display:grid;place-items:center;font-size:22px;box-shadow:0 3px 10px rgba(0,0,0,.4);transition:opacity .4s}
+.env.open .flap{transform:rotateX(180deg);z-index:1}
+.env.open .seal{opacity:0}
+.env .note{position:absolute;left:8%;right:8%;top:10%;height:80%;background:var(--cream);border-radius:6px;z-index:2;transition:transform .9s .5s}
+.env.open .note{transform:translateY(-70px)}
+/* card */
+.card{background:linear-gradient(160deg,#fff7ee,#fde3ea);color:var(--ink);border-radius:22px;padding:34px 26px 30px;box-shadow:0 20px 60px rgba(0,0,0,.55),inset 0 0 0 6px rgba(242,207,134,.55);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:14px;border:1px dashed rgba(201,123,152,.6);border-radius:14px;pointer-events:none}
+.card h1{font-size:clamp(44px,13vw,64px);line-height:1;color:#b3365f;text-shadow:0 2px 0 #fff}
+.card h2{color:#b3365f;font-size:42px}
+.card .kicker{color:#a0728f}
+.big{font:italic 600 22px/1.3 var(--serif);margin:10px 0 4px}
+.date{display:inline-block;margin:14px 0 4px;padding:6px 16px;border-radius:99px;background:#b3365f;color:#fff;font:600 14px var(--ui);letter-spacing:.12em}
+.count{font-size:14px;color:#8a4f74}
+.balloons{display:flex;justify-content:center;gap:10px;font-size:40px;margin-bottom:6px}
+.balloons span{display:inline-block;animation:float 3s ease-in-out infinite}
+.balloons span:nth-child(2){animation-delay:.4s}.balloons span:nth-child(3){animation-delay:.8s}.balloons span:nth-child(4){animation-delay:1.2s}
+.msg{font:italic 500 18px/1.65 var(--serif);min-height:150px;display:flex;align-items:center;justify-content:center;padding:6px 6px}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:12px}
+.dots b{width:8px;height:8px;border-radius:50%;background:#e6bccb;transition:.3s}
+.dots b.a{background:#b3365f;transform:scale(1.4)}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* cake */
+.cake{position:relative;width:200px;margin:36px auto 6px;height:170px}
+.layer{position:absolute;left:0;right:0;border-radius:12px}
+.l1{bottom:0;height:62px;background:linear-gradient(#f9c3d3,#e88aa9)}
+.l2{bottom:62px;left:22px;right:22px;height:50px;background:linear-gradient(#fff0f4,#f4b6c8)}
+.drip{position:absolute;bottom:104px;left:22px;right:22px;height:14px;background:#fff;border-radius:12px 12px 20px 20px}
+.cand{position:absolute;bottom:112px;width:8px;height:34px;border-radius:3px;background:repeating-linear-gradient(45deg,#f2cf86 0 6px,#fff 6px 12px)}
+.fl{position:absolute;left:50%;top:-20px;margin-left:-6px;width:12px;height:20px;border-radius:50% 50% 50% 50%/70% 70% 30% 30%;background:radial-gradient(#fff3b0,#ff9a2e);box-shadow:0 0 16px 6px rgba(255,170,60,.6);animation:fk .25s infinite alternate;transition:opacity .4s}
+@keyframes fk{to{transform:scaleY(1.15) rotate(4deg)}}
+.cand.out .fl{opacity:0}
+.cand:after{content:"";position:absolute;inset:-34px -11px -6px}
+.cand,.env,.btn{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.hint{color:var(--muted);font-size:14px;min-height:22px}
+footer{margin-top:20px;color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div>
+<canvas id="fx"></canvas>
+<main>
+
+<section id="s0" class="on">
+  <div class="kicker">A little something for</div>
+  <h1 style="font-size:clamp(54px,16vw,84px);margin-top:6px">Zoha</h1>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the envelope">
+    <div class="back"></div><div class="note"></div><div class="front"></div><div class="flap"></div><div class="seal">💌</div>
+  </div>
+  <p class="hint">Tap the envelope to open it ✨</p>
+</section>
+
+<section id="s1">
+  <div class="card">
+    <div class="balloons" aria-hidden="true"><span>🎈</span><span>🎀</span><span>🎈</span><span>🎉</span></div>
+    <div class="kicker">Happy Birthday</div>
+    <h1>Zoha</h1>
+    <div class="big">To my one and only bestie 💖</div>
+    <div class="date">4 JANUARY</div>
+    <div class="count" id="cd"></div>
+    <button class="btn" data-go="2">Read my wishes →</button>
+  </div>
+</section>
+
+<section id="s2">
+  <div class="card">
+    <h2>Dear Zoha,</h2>
+    <div class="msg" id="msg"></div>
+    <div class="dots" id="dots"></div>
+    <div class="row">
+      <button class="btn ghost" id="prev" style="color:#b3365f;border-color:#e6bccb;background:#fff">← Back</button>
+      <button class="btn" id="next">Next →</button>
+    </div>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="kicker">Make a wish, Zoha</div>
+  <h2 style="font-size:46px;margin-top:4px">Blow out the candles</h2>
+  <div class="cake" id="cake">
+    <div class="layer l1"></div><div class="layer l2"></div><div class="drip"></div>
+  </div>
+  <p class="hint" id="chint">Tap each candle to blow it out 🕯️</p>
+  <button class="btn ghost" id="relight" hidden>Light them again</button>
+</section>
+
+<section id="s4">
+  <div class="card">
+    <div style="font-size:54px">🎂</div>
+    <h1>Happy Birthday!</h1>
+    <div class="big">Your wish is on its way 🌙</div>
+    <p style="margin:10px 6px 4px;line-height:1.7">Thank you for being my safe place, my laughter, and my favourite person. May this year bring you everything your heart is quietly hoping for.</p>
+    <div class="big" style="margin-top:14px">With all my love,</div>
+    <h2 style="font-size:44px">Your Bestie 💕</h2>
+    <div class="row">
+      <button class="btn" id="party">🎉 More confetti</button>
+      <button class="btn ghost" id="again" style="color:#b3365f;border-color:#e6bccb;background:#fff">↻ Replay</button>
+    </div>
+  </div>
+</section>
+
+<footer>Made with love, just for Zoha 🌸</footer>
+</main>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var secs=[0,1,2,3,4].map(function(i){return $('#s'+i)});
+function show(n){secs.forEach(function(s,i){s.classList.toggle('on',i===n)});window.scrollTo(0,0)}
+for(var i=0;i<40;i++){var st=document.createElement('i');st.style.left=Math.random()*100+'%';st.style.top=Math.random()*100+'%';st.style.animationDelay=Math.random()*3+'s';$('#stars').appendChild(st)}
+
+/* confetti */
+var cv=$('#fx'),cx=cv.getContext('2d'),P=[],run=false;
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);
+var cols=['#f4b6c8','#f2cf86','#ff7a96','#ffffff','#c9a0ff','#8fe3cf'];
+function burst(n,x,y){for(var i=0;i<n;i++){var a=Math.random()*Math.PI*2,v=4+Math.random()*9;
+P.push({x:x==null?Math.random()*cv.width:x,y:y==null?-10:y,vx:x==null?(Math.random()-.5)*3:Math.cos(a)*v,vy:x==null?2+Math.random()*3:Math.sin(a)*v-4,
+w:6+Math.random()*6,h:4+Math.random()*5,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length],l:260+Math.random()*120})}
+if(!run){run=true;requestAnimationFrame(tick)}}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);
+P=P.filter(function(p){p.vy+=.12;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;p.l--;return p.l>0&&p.y<cv.height+20});
+P.forEach(function(p){cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.globalAlpha=Math.min(1,p.l/60);cx.fillStyle=p.c;cx.fillRect(-p.w/2,-p.h/2,p.w,p.h);cx.restore()});
+if(P.length)requestAnimationFrame(tick);else run=false}
+
+/* envelope */
+var env=$('#env'),opened=false;
+function openEnv(){if(opened)return;opened=true;env.classList.add('open');burst(60,innerWidth/2,innerHeight/2);setTimeout(function(){show(1);burst(120)},1700)}
+env.addEventListener('click',openEnv);
+env.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')openEnv()});
+
+/* countdown to 4 Jan */
+(function(){var n=new Date(),t=new Date(n.getFullYear(),0,4);
+var d0=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+if(d0>t)t=new Date(n.getFullYear()+1,0,4);
+var d=Math.round((t-d0)/864e5);
+$('#cd').textContent=d===0?'🎉 It\u2019s TODAY! 🎉':d===1?'Just 1 more sleep!':d+' days to the best day of the year';
+})();
+
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.go);if(b.dataset.go==='2')render()})});
+
+/* wishes */
+var W=[
+"Some people are just made of sunshine, and you, Zoha, are one of them. Thank you for lighting up my days.",
+"You\u2019re not just my best friend, you\u2019re my family, my secret-keeper, and my partner in every little madness.",
+"With you, even ordinary days turn into memories I never want to forget. I\u2019m so lucky to have you.",
+"May your year be full of laughter, peace, success, and every dream you\u2019ve whispered to the stars. \u2728",
+"I\u2019ll always be right here for you, through every up and down. Now go make a wish, birthday girl! \ud83c\udf82"];
+var k=0,dots=$('#dots');
+W.forEach(function(){dots.appendChild(document.createElement('b'))});
+function render(){$('#msg').textContent=W[k];[].forEach.call(dots.children,function(d,i){d.classList.toggle('a',i===k)});
+$('#prev').style.visibility=k?'visible':'hidden';$('#next').textContent=k===W.length-1?'Make a wish 🎂':'Next \u2192'}
+$('#prev').onclick=function(){if(k>0){k--;render()}};
+$('#next').onclick=function(){if(k<W.length-1){k++;render()}else{show(3);setup()}};
+
+/* cake */
+var cake=$('#cake'),out=0,N=5;
+function setup(){out=0;$('#relight').hidden=true;$('#chint').textContent='Tap each candle to blow it out \ud83d\udd6f\ufe0f';
+cake.querySelectorAll('.cand').forEach(function(c){c.remove()});
+for(var i=0;i<N;i++){var c=document.createElement('div');c.className='cand';c.style.left=(34+i*30)+'px';c.setAttribute('role','button');c.setAttribute('aria-label','Candle '+(i+1));c.tabIndex=0;
+c.innerHTML='<div class="fl"></div>';(function(c){function blow(){if(c.classList.contains('out'))return;c.classList.add('out');out++;
+if(out===N){$('#chint').textContent='Wish made! \ud83d\udcab';burst(140);setTimeout(function(){show(4);burst(160)},1400)}}
+c.addEventListener('click',blow);c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')blow()})})(c);
+cake.appendChild(c)}}
+$('#party').onclick=function(){burst(180)};
+$('#again').onclick=function(){k=0;opened=false;env.classList.remove('open');show(0)};
+})();
+</script>
+</body>
+</html>
